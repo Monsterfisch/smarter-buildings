@@ -219,9 +219,11 @@ local AOB_MENU_ITEM = "8B 56 10 8B 46 4C 8B 4E 0C 52 8B 50 08 03 56 08 8B 40 04 
 local MENU_ITEM_MOUSE = { 0x19, { 0xB9 } }
 local MENU_ITEM_IS_INSIDE = 0x1E
 local MOUSE_LEFT_CLICK = 0x34
-local AOB_KEY_GUARD = "F7 C1 00 00 00 40 0F 85 ? ? ? ? B9 ? ? ? ? E8 ? ? ? ? 85 C0 0F 84 ? ? ? ? 83 3D "
-  .. "? ? ? ? FF 75 ? A1 ? ? ? ? 8B 0C 85 ? ? ? ? 3B CB 74 ? 8B C1"
-local KEY_GUARD_SCREEN = { 0x0C, { 0xB9 } }
+-- The screen object in the key handler. The match ends before the S key path, which keyboard
+-- modules rewrite.
+local AOB_KEY_GUARD = "83 C2 02 52 83 C0 02 50 E9 ? ? ? ? F7 C1 00 00 00 40 0F 85 ? ? ? ? B9 ? ? ? ? "
+  .. "E8 ? ? ? ? 85 C0 0F 84 ? ? ? ? 83 3D ? ? ? ? FF 75 ?"
+local KEY_GUARD_SCREEN = { 0x19, { 0xB9 } }
 local SCREEN_MENU_TAB = 0x10
 local SCREEN_ID = 0x0C
 local AOB_AI_TYPES = "69 C0 F4 39 00 00 8B 88 ? ? ? ? 69 C9 A4 02 00 00"
