@@ -2,6 +2,12 @@
 
 Earlier versions are described in the commit messages (`<version> - <what changed>`).
 
+## 1.0.15
+
+- The Repair button works again when UCP2 Legacy's keyboard option (WASD and quicksave keys)
+  is on. That option rewrites the code the button used to find the screen object, so the button
+  turned off with an error at launch.
+
 ## 1.0.13 (unreleased)
 
 - **Every option is off by default**, so the module alone plays like the original game. The
