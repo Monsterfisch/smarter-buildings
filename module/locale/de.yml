@@ -57,3 +57,11 @@ cat_building_repair_qol: Bauen und Reparieren
 cat_buildings_placement: Gebäude und Platzierung
 cat_economy_controls: Wirtschaftssteuerung
 cat_economy_upkeep: Wirtschaft und Instandhaltung
+pits_stacked: 'Fallgruben treffen alle Einheiten darauf'
+pits_stacked_tooltip: 'Wenn eine Fallgrube auslöst, nimmt die erste Einheit den vollen Schaden, alle anderen Einheiten auf diesem Feld den Schaden einer aufklappenden Grube.'
+pits_open_damage: 'Schaden einer ausgelösten Fallgrube (% des Grubenschadens)'
+pits_open_damage_tooltip: 'Eine ausgelöste Fallgrube verletzt Einheiten darauf und Einheiten, die hineintreten, mit jeder Stufe weniger: diesen Anteil ihres Schadens, während sie aufklappt, ein Drittel davon in der ersten Hälfte ihrer offenen Zeit, ein Neuntel in der zweiten. 0 schaltet das ab.'
+pits_open_time: 'Wie lange eine ausgelöste Fallgrube bleibt (% der Spielzeit)'
+pits_open_time_tooltip: 'Eine ausgelöste Fallgrube liegt diesen Anteil der Zeit offen, die das Spiel ihr gibt, dann verschwindet sie. 100 ist die Zeit des Spiels (etwa 17 Sekunden), 46 etwa 8 Sekunden.'
+pits_damage: 'Schaden der Fallgrube'
+pits_damage_tooltip: 'Der Schaden, den die erste Einheit nimmt, wenn eine Fallgrube auslöst (ein Soldat hat etwa 10000 bis 20000 Leben). 0 lässt den Schaden des Spiels.'

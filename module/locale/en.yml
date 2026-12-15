@@ -57,3 +57,11 @@ cat_building_repair_qol: Building and repair
 cat_buildings_placement: Buildings and placement
 cat_economy_controls: Economy controls
 cat_economy_upkeep: Economy and upkeep
+pits_stacked: 'Killing pits hit every unit on them'
+pits_stacked_tooltip: 'When a killing pit springs, the first unit takes its full damage and every other unit standing on that tile takes the damage of a springing pit.'
+pits_open_damage: 'Damage of a sprung killing pit (% of the pit damage)'
+pits_open_damage_tooltip: 'A killing pit that has sprung still hurts units on it and units that step in, less at each stage: this share of its damage while it springs, a third of that in the first half of its open time, a ninth in the second half. 0 turns this off.'
+pits_open_time: 'How long a sprung killing pit stays (% of the game''s time)'
+pits_open_time_tooltip: 'A killing pit that has sprung lies open for this share of the time the game keeps it, then it is gone. 100 is the game''s time (about 17 seconds), 46 about 8 seconds.'
+pits_damage: 'Killing pit damage'
+pits_damage_tooltip: 'The damage the first unit takes when a killing pit springs (a soldier has about 10000 to 20000 health). 0 keeps the game''s damage.'

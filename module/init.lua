@@ -45,6 +45,7 @@ local DEFAULTS = {
   stables = { breed = false, panel = false, breed_seconds = 0, slowdown = false, normal_horses = 4,
     slowdown_factor = 3, slowest_seconds = 600 },
   ai = { decorations = false },
+  killing_pits = { hit_stacked = true, open_damage = 33, open_time = 46, damage = 8000 },
 }
 
 ---------------------------------------------------------------------------------------
@@ -1044,6 +1045,25 @@ local function enable(self, config)
   local farmTiles = setting(config, "farms", "ground_overlay")
   local cows = setting(config, "farms", "keep_cows")
   local decorations = setting(config, "ai", "decorations")
+  local pitStacked = setting(config, "killing_pits", "hit_stacked")
+  local pitOpen = number(config, "killing_pits", "open_damage", 0, 100)
+  local pitTime = number(config, "killing_pits", "open_time", 10, 100)
+  local pitDamage = number(config, "killing_pits", "damage", 0, 100000)
+  if pitTime ~= 100 then
+    install("How long open killing pits stay", function()
+      local time = require("pits").setOpenTime(pitTime)
+      log(INFO, string.format("%s: open killing pits stay %d updates (the game's 2000)", MODULE_NAME, time))
+    end)
+  end
+  if pitStacked or pitOpen > 0 or pitDamage > 0 then
+    install("Killing pits hitting every unit", function()
+      local full, open = require("pits").install({ expectBytes = expectBytes, assemble = assemble,
+        jumpTo = jumpTo, maxUnits = data.version.isExtreme() and 10000 or 2500 }, pitStacked, pitOpen, pitDamage)
+      log(INFO, string.format("%s: killing pits: every unit on a springing pit hit %s, damage %d, "
+        .. "then %d springing, %d and %d open", MODULE_NAME, pitStacked and "on" or "off", -full, -open,
+        -math.floor(open / 3 + 0.5), -math.floor(open / 9 + 0.5)))
+    end)
+  end
   if not (dynamicDoors or storageDoors or unstuck or firemen or maces or repairButton or repairGold
       or fireBlocks or aiRepair or stables or hunters or dairy or farmTiles or cows or decorations) then return end
 

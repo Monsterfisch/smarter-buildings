@@ -5,3 +5,4 @@ files:
 - src: init.lua
 - src: locale
 - src: templates.lua
+- src: pits.lua

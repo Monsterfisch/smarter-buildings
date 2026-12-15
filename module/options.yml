@@ -184,6 +184,59 @@ options:
   - '{{ai}}'
   - '{{fixes}}'
   - '{{cat_ai_building_repair}}'
+- url: smarter-buildings.killing_pits.hit_stacked
+  name: smarter-buildings-killing-pits-hit-stacked
+  display: UCP2Switch
+  contents:
+    type: boolean
+    value: true
+  header: '{{pits_stacked}}'
+  text: '{{pits_stacked_tooltip}}'
+  category:
+  - '{{balance_changes}}'
+  - '{{improvements}}'
+- url: smarter-buildings.killing_pits.open_damage
+  name: smarter-buildings-killing-pits-open-damage
+  display: Number
+  contents:
+    type: integer
+    value: 33
+    min: 0
+    max: 100
+    step: 5
+  header: '{{pits_open_damage}}'
+  text: '{{pits_open_damage_tooltip}}'
+  category:
+  - '{{balance_changes}}'
+  - '{{improvements}}'
+- url: smarter-buildings.killing_pits.damage
+  name: smarter-buildings-killing-pits-damage
+  display: Number
+  contents:
+    type: integer
+    value: 8000
+    min: 0
+    max: 100000
+    step: 500
+  header: '{{pits_damage}}'
+  text: '{{pits_damage_tooltip}}'
+  category:
+  - '{{balance_changes}}'
+  - '{{improvements}}'
+- url: smarter-buildings.killing_pits.open_time
+  name: smarter-buildings-killing-pits-open-time
+  display: Number
+  contents:
+    type: integer
+    value: 46
+    min: 10
+    max: 100
+    step: 1
+  header: '{{pits_open_time}}'
+  text: '{{pits_open_time_tooltip}}'
+  category:
+  - '{{balance_changes}}'
+  - '{{improvements}}'
 - url: smarter-buildings.repair.x
   name: smarter-buildings-repair-x
   display: Number
