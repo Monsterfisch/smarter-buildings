@@ -189,7 +189,7 @@ options:
   display: UCP2Switch
   contents:
     type: boolean
-    value: true
+    value: false
   header: '{{pits_stacked}}'
   text: '{{pits_stacked_tooltip}}'
   category:
@@ -200,7 +200,7 @@ options:
   display: Number
   contents:
     type: integer
-    value: 33
+    value: 0
     min: 0
     max: 100
     step: 5
@@ -214,7 +214,7 @@ options:
   display: Number
   contents:
     type: integer
-    value: 8000
+    value: 0
     min: 0
     max: 100000
     step: 500
@@ -228,7 +228,7 @@ options:
   display: Number
   contents:
     type: integer
-    value: 46
+    value: 100
     min: 10
     max: 100
     step: 1

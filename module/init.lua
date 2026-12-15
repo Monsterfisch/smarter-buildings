@@ -45,7 +45,7 @@ local DEFAULTS = {
   stables = { breed = false, panel = false, breed_seconds = 0, slowdown = false, normal_horses = 4,
     slowdown_factor = 3, slowest_seconds = 600 },
   ai = { decorations = false },
-  killing_pits = { hit_stacked = true, open_damage = 33, open_time = 46, damage = 8000 },
+  killing_pits = { hit_stacked = false, open_damage = 0, open_time = 100, damage = 0 },
 }
 
 ---------------------------------------------------------------------------------------

@@ -59,4 +59,17 @@ config-sparse:
           decorations:
             contents:
               suggested-value: true
+        killing_pits:
+          hit_stacked:
+            contents:
+              suggested-value: true
+          open_damage:
+            contents:
+              suggested-value: 33
+          damage:
+            contents:
+              suggested-value: 8000
+          open_time:
+            contents:
+              suggested-value: 46
   plugins: {}
