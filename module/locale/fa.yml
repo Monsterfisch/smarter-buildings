@@ -57,11 +57,11 @@ cat_building_repair_qol: ساخت و تعمیر
 cat_buildings_placement: ساختمان‌ها و جای‌گذاری
 cat_economy_controls: کنترل‌های اقتصادی
 cat_economy_upkeep: اقتصاد و نگهداری
-pits_stacked: 'Killing pits hit every unit on them'
-pits_stacked_tooltip: 'When a killing pit springs, the first unit takes its full damage and every other unit standing on that tile takes the damage of a springing pit.'
-pits_open_damage: 'Damage of a sprung killing pit (% of the pit damage)'
-pits_open_damage_tooltip: 'A killing pit that has sprung still hurts units on it and units that step in, less at each stage: this share of its damage while it springs, a third of that in the first half of its open time, a ninth in the second half. 0 turns this off.'
-pits_open_time: 'How long a sprung killing pit stays (% of the game''s time)'
-pits_open_time_tooltip: 'A killing pit that has sprung lies open for this share of the time the game keeps it, then it is gone. 100 is the game''s time (about 17 seconds), 46 about 8 seconds.'
-pits_damage: 'Killing pit damage'
-pits_damage_tooltip: 'The damage the first unit takes when a killing pit springs (a soldier has about 10000 to 20000 health). 0 keeps the game''s damage.'
+pits_stacked: 'گودال‌های مرگ به همهٔ واحدهای روی خود آسیب می‌زنند'
+pits_stacked_tooltip: 'وقتی گودال مرگ فعال می‌شود، نخستین واحد آسیب کامل آن را می‌بیند و هر واحد دیگری که روی آن کاشی ایستاده آسیب گودال در حال فعال شدن را می‌بیند.'
+pits_open_damage: 'آسیب گودال مرگ فعال‌شده (% از آسیب گودال)'
+pits_open_damage_tooltip: 'گودال مرگ فعال‌شده همچنان به واحدهای روی خود و واحدهایی که وارد آن می‌شوند آسیب می‌زند و در هر مرحله کمتر می‌شود: این سهم از آسیبش هنگام فعال شدن، یک‌سوم آن در نیمهٔ اول زمان باز بودن و یک‌نهم در نیمهٔ دوم. 0 این را خاموش می‌کند.'
+pits_open_time: 'مدت ماندن گودال مرگ فعال‌شده (% از زمان بازی)'
+pits_open_time_tooltip: 'گودال مرگ فعال‌شده به اندازهٔ این سهم از زمانی که بازی نگه می‌دارد باز می‌ماند و سپس ناپدید می‌شود. 100 زمان بازی است (حدود 17 ثانیه)، 46 حدود 8 ثانیه.'
+pits_damage: 'آسیب گودال مرگ'
+pits_damage_tooltip: 'آسیبی که نخستین واحد هنگام فعال شدن گودال مرگ می‌بیند (یک سرباز حدود 10000 تا 20000 جان دارد). 0 آسیب بازی را نگه می‌دارد.'

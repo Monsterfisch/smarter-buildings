@@ -57,11 +57,11 @@ cat_building_repair_qol: Construcción y reparación
 cat_buildings_placement: Edificios y colocación
 cat_economy_controls: Controles económicos
 cat_economy_upkeep: Economía y mantenimiento
-pits_stacked: 'Killing pits hit every unit on them'
-pits_stacked_tooltip: 'When a killing pit springs, the first unit takes its full damage and every other unit standing on that tile takes the damage of a springing pit.'
-pits_open_damage: 'Damage of a sprung killing pit (% of the pit damage)'
-pits_open_damage_tooltip: 'A killing pit that has sprung still hurts units on it and units that step in, less at each stage: this share of its damage while it springs, a third of that in the first half of its open time, a ninth in the second half. 0 turns this off.'
-pits_open_time: 'How long a sprung killing pit stays (% of the game''s time)'
-pits_open_time_tooltip: 'A killing pit that has sprung lies open for this share of the time the game keeps it, then it is gone. 100 is the game''s time (about 17 seconds), 46 about 8 seconds.'
-pits_damage: 'Killing pit damage'
-pits_damage_tooltip: 'The damage the first unit takes when a killing pit springs (a soldier has about 10000 to 20000 health). 0 keeps the game''s damage.'
+pits_stacked: 'Los fosos de la muerte golpean a todas las unidades sobre ellos'
+pits_stacked_tooltip: 'Cuando un foso de la muerte se activa, la primera unidad recibe todo su daño y cada otra unidad sobre esa casilla recibe el daño de un foso al activarse.'
+pits_open_damage: 'Daño de un foso de la muerte activado (% del daño del foso)'
+pits_open_damage_tooltip: 'Un foso de la muerte activado sigue dañando a las unidades encima y a las que pisan en él, menos en cada fase: esta parte de su daño al activarse, un tercio en la primera mitad de su tiempo abierto y un noveno en la segunda mitad. 0 desactiva esto.'
+pits_open_time: 'Duración de un foso de la muerte activado (% del tiempo del juego)'
+pits_open_time_tooltip: 'Un foso de la muerte activado permanece abierto esta parte del tiempo que lo mantiene el juego y luego desaparece. 100 es el tiempo del juego (unos 17 segundos), 46 unos 8 segundos.'
+pits_damage: 'Daño del foso de la muerte'
+pits_damage_tooltip: 'El daño que recibe la primera unidad cuando un foso de la muerte se activa (un soldado tiene entre 10000 y 20000 de salud). 0 mantiene el daño del juego.'

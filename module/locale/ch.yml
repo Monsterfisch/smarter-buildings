@@ -57,11 +57,11 @@ cat_building_repair_qol: 建造与修复
 cat_buildings_placement: 建筑与放置
 cat_economy_controls: 经济操控
 cat_economy_upkeep: 经济与维护
-pits_stacked: 'Killing pits hit every unit on them'
-pits_stacked_tooltip: 'When a killing pit springs, the first unit takes its full damage and every other unit standing on that tile takes the damage of a springing pit.'
-pits_open_damage: 'Damage of a sprung killing pit (% of the pit damage)'
-pits_open_damage_tooltip: 'A killing pit that has sprung still hurts units on it and units that step in, less at each stage: this share of its damage while it springs, a third of that in the first half of its open time, a ninth in the second half. 0 turns this off.'
-pits_open_time: 'How long a sprung killing pit stays (% of the game''s time)'
-pits_open_time_tooltip: 'A killing pit that has sprung lies open for this share of the time the game keeps it, then it is gone. 100 is the game''s time (about 17 seconds), 46 about 8 seconds.'
-pits_damage: 'Killing pit damage'
-pits_damage_tooltip: 'The damage the first unit takes when a killing pit springs (a soldier has about 10000 to 20000 health). 0 keeps the game''s damage.'
+pits_stacked: '杀人坑命中其上的所有单位'
+pits_stacked_tooltip: '杀人坑触发时，第一个单位承受全部伤害，站在该地块上的其余每个单位承受触发中的杀人坑伤害。'
+pits_open_damage: '已触发杀人坑的伤害（占杀人坑伤害的 %）'
+pits_open_damage_tooltip: '已触发的杀人坑仍会伤害其上和踏入的单位，并逐阶段递减：触发时为此比例，敞开时间前半段为其三分之一，后半段为其九分之一。0 为关闭。'
+pits_open_time: '已触发杀人坑的持续时间（占游戏原时间的 %）'
+pits_open_time_tooltip: '已触发的杀人坑会按游戏原时间的这一比例保持敞开，之后消失。100 为游戏原时间（约 17 秒），46 约为 8 秒。'
+pits_damage: '杀人坑伤害'
+pits_damage_tooltip: '杀人坑触发时第一个单位承受的伤害（一名士兵约有 10000 到 20000 生命值）。0 保留游戏原伤害。'

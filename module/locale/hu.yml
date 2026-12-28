@@ -57,11 +57,11 @@ cat_building_repair_qol: Építés és javítás
 cat_buildings_placement: Épületek és elhelyezés
 cat_economy_controls: Gazdasági vezérlés
 cat_economy_upkeep: Gazdaság és fenntartás
-pits_stacked: 'Killing pits hit every unit on them'
-pits_stacked_tooltip: 'When a killing pit springs, the first unit takes its full damage and every other unit standing on that tile takes the damage of a springing pit.'
-pits_open_damage: 'Damage of a sprung killing pit (% of the pit damage)'
-pits_open_damage_tooltip: 'A killing pit that has sprung still hurts units on it and units that step in, less at each stage: this share of its damage while it springs, a third of that in the first half of its open time, a ninth in the second half. 0 turns this off.'
-pits_open_time: 'How long a sprung killing pit stays (% of the game''s time)'
-pits_open_time_tooltip: 'A killing pit that has sprung lies open for this share of the time the game keeps it, then it is gone. 100 is the game''s time (about 17 seconds), 46 about 8 seconds.'
-pits_damage: 'Killing pit damage'
-pits_damage_tooltip: 'The damage the first unit takes when a killing pit springs (a soldier has about 10000 to 20000 health). 0 keeps the game''s damage.'
+pits_stacked: 'A csapdavermek minden rajtuk álló egységet eltalálnak'
+pits_stacked_tooltip: 'Amikor egy csapdaverem kiold, az első egység a teljes sebzését kapja, minden más azon a mezőn álló egység pedig a kioldó verem sebzését.'
+pits_open_damage: 'Kioldott csapdaverem sebzése (a verem sebzésének %-a)'
+pits_open_damage_tooltip: 'Egy kioldott csapdaverem továbbra is sebzi a rajta álló és a belelépő egységeket, szakaszonként egyre kevésbé: kioldáskor a sebzése ekkora részét, nyitott idejének első felében ennek harmadát, második felében kilencedét okozza. A 0 kikapcsolja.'
+pits_open_time: 'Meddig marad meg a kioldott csapdaverem (a játék idejének %-a)'
+pits_open_time_tooltip: 'Egy kioldott csapdaverem a játék által megszabott idő ekkora részéig marad nyitva, majd eltűnik. A 100 a játék ideje (kb. 17 másodperc), a 46 kb. 8 másodperc.'
+pits_damage: 'Csapdaverem sebzése'
+pits_damage_tooltip: 'Az a sebzés, amelyet az első egység kap a csapdaverem kioldásakor (egy katonának kb. 10000–20000 életereje van). A 0 megtartja a játék sebzését.'

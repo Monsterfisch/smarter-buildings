@@ -1056,12 +1056,15 @@ local function enable(self, config)
     end)
   end
   if pitStacked or pitOpen > 0 or pitDamage > 0 then
-    install("Killing pits hitting every unit", function()
-      local full, open = require("pits").install({ expectBytes = expectBytes, assemble = assemble,
-        jumpTo = jumpTo, maxUnits = data.version.isExtreme() and 10000 or 2500 }, pitStacked, pitOpen, pitDamage)
-      log(INFO, string.format("%s: killing pits: every unit on a springing pit hit %s, damage %d, "
-        .. "then %d springing, %d and %d open", MODULE_NAME, pitStacked and "on" or "off", -full, -open,
-        -math.floor(open / 3 + 0.5), -math.floor(open / 9 + 0.5)))
+    -- after every module's enable: Rebalancer writes the damage instruction this replaces
+    hooks.registerHookCallback("afterInit", function()
+      install("Killing pits hitting every unit", function()
+        local full, open = require("pits").install({ expectBytes = expectBytes, assemble = assemble,
+          jumpTo = jumpTo, maxUnits = data.version.isExtreme() and 10000 or 2500 }, pitStacked, pitOpen, pitDamage)
+        log(INFO, string.format("%s: killing pits: every unit on a springing pit hit %s, damage %d, "
+          .. "then %d springing, %d and %d open", MODULE_NAME, pitStacked and "on" or "off", -full, -open,
+          -math.floor(open / 3 + 0.5), -math.floor(open / 9 + 0.5)))
+      end)
     end)
   end
   if not (dynamicDoors or storageDoors or unstuck or firemen or maces or repairButton or repairGold

@@ -14,8 +14,8 @@
   * open_time: how long an open pit stays (percent of the game's 2000 updates) before it is gone.
 
   The function's start is hooked by Improved Tunnelers (tunnellers digging are safe), so the
-  pattern starts after it; the damage instruction's number is set by Rebalancer, so it is read
-  when this runs.
+  pattern starts after it; the damage instruction's number is set by Rebalancer (0 included), so
+  this runs after every module's enable and reads it then.
 ]]
 
 local pits = {}
@@ -68,8 +68,8 @@ local DAMAGE_SCRIPT = [[
 
 -- Only a pit that was armed is marked sprung (bx = 1). The pit's state (+0x12C): 0 armed, 1
 -- springing (its opening pictures, by a frame count), 2 open (gone after a while), -1 / -2 closing.
--- Writing 1 again into an open pit restarted the opening with a frame count past the end of
--- its picture list, and the game drew a picture that is not there (a crash, 1.0.16).
+-- Writing 1 again into an open pit restarts the opening with a frame count past the end of its
+-- picture list, and the game draws a picture that is not there (a crash).
 -- esp: ebx, edi, esi, return, unit (the function pushed esi, edi, ebx)
 local SPRUNG_SCRIPT = [[
   cmp byte [FORCE], 0
@@ -147,8 +147,8 @@ function pits.install(env, stacked, openPercent, damage)
   local health = core.readInteger(f + DAMAGE + 2)
   local full = core.readInteger(f + DAMAGE + 6)
   if full >= 0x80000000 then full = full - 0x100000000 end
-  if full >= 0 then error("the killing pit's damage is not a loss of health", 0) end
   if damage and damage > 0 then full = -damage end
+  if full > 0 then error("the killing pit's damage is not a loss of health", 0) end
   local open = math.floor(full * openPercent / 100 + 0.5)
   local stages = { full, open, math.floor(open / 3 + 0.5), math.floor(open / 9 + 0.5) }
   local units = core.readInteger(f + UNIT_TILE + 2) - 0xD4

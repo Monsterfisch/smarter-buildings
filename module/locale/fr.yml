@@ -57,11 +57,11 @@ cat_building_repair_qol: Construction et réparation
 cat_buildings_placement: Bâtiments et placement
 cat_economy_controls: Commandes économiques
 cat_economy_upkeep: Économie et entretien
-pits_stacked: 'Killing pits hit every unit on them'
-pits_stacked_tooltip: 'When a killing pit springs, the first unit takes its full damage and every other unit standing on that tile takes the damage of a springing pit.'
-pits_open_damage: 'Damage of a sprung killing pit (% of the pit damage)'
-pits_open_damage_tooltip: 'A killing pit that has sprung still hurts units on it and units that step in, less at each stage: this share of its damage while it springs, a third of that in the first half of its open time, a ninth in the second half. 0 turns this off.'
-pits_open_time: 'How long a sprung killing pit stays (% of the game''s time)'
-pits_open_time_tooltip: 'A killing pit that has sprung lies open for this share of the time the game keeps it, then it is gone. 100 is the game''s time (about 17 seconds), 46 about 8 seconds.'
-pits_damage: 'Killing pit damage'
-pits_damage_tooltip: 'The damage the first unit takes when a killing pit springs (a soldier has about 10000 to 20000 health). 0 keeps the game''s damage.'
+pits_stacked: 'Les fosses meurtrières touchent toutes les unités dessus'
+pits_stacked_tooltip: 'Quand une fosse meurtrière se déclenche, la première unité subit tous ses dégâts et chaque autre unité sur cette case subit les dégâts d''une fosse qui se déclenche.'
+pits_open_damage: 'Dégâts d''une fosse meurtrière déclenchée (% des dégâts de la fosse)'
+pits_open_damage_tooltip: 'Une fosse meurtrière déclenchée blesse encore les unités dessus et celles qui y entrent, moins à chaque étape : cette part de ses dégâts au déclenchement, un tiers de cela pendant la première moitié de son temps ouvert, un neuvième pendant la seconde moitié. 0 désactive cela.'
+pits_open_time: 'Durée d''une fosse meurtrière déclenchée (% du temps du jeu)'
+pits_open_time_tooltip: 'Une fosse meurtrière déclenchée reste ouverte cette part du temps prévu par le jeu, puis disparaît. 100 correspond au temps du jeu (environ 17 secondes), 46 à environ 8 secondes.'
+pits_damage: 'Dégâts des fosses meurtrières'
+pits_damage_tooltip: 'Les dégâts subis par la première unité quand une fosse meurtrière se déclenche (un soldat a environ 10000 à 20000 points de vie). 0 conserve les dégâts du jeu.'

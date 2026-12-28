@@ -57,11 +57,11 @@ cat_building_repair_qol: Строительство и ремонт
 cat_buildings_placement: Здания и размещение
 cat_economy_controls: Управление экономикой
 cat_economy_upkeep: Экономика и содержание
-pits_stacked: 'Killing pits hit every unit on them'
-pits_stacked_tooltip: 'When a killing pit springs, the first unit takes its full damage and every other unit standing on that tile takes the damage of a springing pit.'
-pits_open_damage: 'Damage of a sprung killing pit (% of the pit damage)'
-pits_open_damage_tooltip: 'A killing pit that has sprung still hurts units on it and units that step in, less at each stage: this share of its damage while it springs, a third of that in the first half of its open time, a ninth in the second half. 0 turns this off.'
-pits_open_time: 'How long a sprung killing pit stays (% of the game''s time)'
-pits_open_time_tooltip: 'A killing pit that has sprung lies open for this share of the time the game keeps it, then it is gone. 100 is the game''s time (about 17 seconds), 46 about 8 seconds.'
-pits_damage: 'Killing pit damage'
-pits_damage_tooltip: 'The damage the first unit takes when a killing pit springs (a soldier has about 10000 to 20000 health). 0 keeps the game''s damage.'
+pits_stacked: 'Волчьи ямы бьют всех юнитов на них'
+pits_stacked_tooltip: 'Когда волчья яма срабатывает, первый юнит получает её полный урон, а все остальные юниты на этой клетке — урон срабатывающей ямы.'
+pits_open_damage: 'Урон сработавшей волчьей ямы (% от урона ямы)'
+pits_open_damage_tooltip: 'Сработавшая волчья яма продолжает ранить юнитов на ней и заходящих в неё, с каждым этапом слабее: эту долю урона при срабатывании, треть от неё в первой половине открытого времени и девятую часть во второй половине. 0 отключает это.'
+pits_open_time: 'Как долго остаётся сработавшая волчья яма (% от времени игры)'
+pits_open_time_tooltip: 'Сработавшая волчья яма остаётся открытой эту долю времени, заданного игрой, затем исчезает. 100 — время игры (около 17 секунд), 46 — около 8 секунд.'
+pits_damage: 'Урон волчьей ямы'
+pits_damage_tooltip: 'Урон, который получает первый юнит при срабатывании волчьей ямы (у солдата около 10000–20000 здоровья). 0 оставляет урон игры.'
